@@ -12,9 +12,15 @@
 <body>
     <nav id="navbar-port">
         <div id="logo">
-            <li style="padding: 10px;"><a>Portofolio</a></li>
+            <a>Portofolio</a>
         </div>
-        <ul>
+        <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul id="navMenu">
             <li><a href="#home">Beranda</a></li>
             <li><a href="#about">Tentang</a></li>
             <li><a href="#skills">Skills</a></li>
@@ -293,6 +299,19 @@
     function closeLightbox() {
         document.getElementById("lightbox").style.display = "none";
     }
+
+    const navToggle = document.getElementById("navToggle");
+    const navMenu = document.getElementById("navMenu");
+
+    navToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+    });
+
+    document.querySelectorAll("#navMenu a").forEach(link => {
+        link.addEventListener("click", () => {
+            navMenu.classList.remove("active");
+        });
+    });
 </script>
 <div id="lightbox" onclick="closeLightbox()">
     <img id="lightbox-img">
