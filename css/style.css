@@ -97,6 +97,35 @@
             box-shadow: 0 8px 20px rgba(0,0,0,0.2);
         }
 
+        .hero-cv {
+            margin-top: 25px;
+        }
+
+        .btn-cv {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 28px;
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--secondary);
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-cv i {
+            font-size: 16px;
+        }
+
+        .btn-cv:hover {
+            background: var(--secondary);
+            color: var(--text-dark);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            transform: translateY(-2px);
+        }
+
 
         .hero-img {
             display: flex;
@@ -531,32 +560,36 @@
                 width: auto;
             }
 
-
+            .hero-social,
+            .hero-cv {
+                justify-content: center;
+                display: flex;
+            }
         }
 
         #lightbox {
-    position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,0.85);
-    display: none;
-    justify-content: center;
-    align-items: center;
-    z-index: 2000;
-}
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.85);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+        }
 
-#lightbox img {
-    max-width: 90%;
-    max-height: 90%;
-    border-radius: 12px;
-    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
-    cursor: zoom-out;
-}
+        #lightbox img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+            cursor: zoom-out;
+        }
 
-.thumb {
-    cursor: zoom-in;
-    transition: transform 0.3s;
-}
+        .thumb {
+            cursor: zoom-in;
+            transition: transform 0.3s;
+        }
 
-.thumb:hover {
-    transform: scale(1.03);
-}
+        .thumb:hover {
+            transform: scale(1.03);
+        }
